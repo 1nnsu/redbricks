@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/year_animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <script type="text/javascript" src="./script/ScrollToPlugin.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <!-- 패럴렉스 -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+        <!-- 유튜브 라이브러리 -->
+        <script src="https://unpkg.com/youtube-background@1.0.14/jquery.youtube-background.min.js"></script>
+    </head>
+    <body>
+        <!-- 헤더 시작 { -->
+       <header class="whiteBg2">
+           <div class="inner">
+               <a href="./index.html">
+                   <img src="./img/header/black_logo.svg" alt="Red Bricks" class="black logo"/>
+                   <img src="./img/header/white_logo.svg" alt="Red Bricks" class="white logo"/>
+               </a>
+               <ul class="menuList">
+                    <li>
+                        <a href="./sub02_1.html" class="item">SERVICE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub02_1.html">DIGITAL MARKETING <br/>CONSULTING</a></li>
+                            <li><a href="./sub02_2.html">CONTENT DESIGN <br/>SEVICE</a></li>
+                            <li><a href="./sub02_3.html">CREATIVE MEDIA <br/>CONTENTS</a></li>
+                            <!-- <li><a href="./sub02_4.html"> VOUCHER </a></li> -->
+                        </ul>
+                    </li>
+                    <li><a href="./sub02_4.html"><div class="item">VOUCHER</div></a></li>
+                    <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                    <li>
+                        <a href="./sub01_1.html" class="item">ABOUT</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub01_1.html">ABOUT</a></li>
+                            <li><a href="./sub01_2.html">CONTACT</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./sub04_1.html" class="item">BRICKSLIFE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub04_1.html">사내문화</a></li>
+                            <li><a href="./sub04_2.html">인재채용</a></li>
+                            <li><a href="./sub05_1.html">News</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li>
+                        <a href="./sub05_1.html" class="item">NEWSROOM</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub05_1.html">NEWS</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./sub01_2.html" class="contactBtn"> <img src="./img/header/check_icon.svg" alt="v" class="icon white" /><img src="./img/header/balck_check_icon.svg" alt="v" class="icon black" /> <span class="text">CONTACT</span></a></li>
+                </ul>
+                <button type="button" class="slideMenuBtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+           </div>
+       </header>
+       <section class="mobileMenu">
+           <ul class="menuList">
+                <li>
+                    <div class="item">
+                        <span class="text">ABOUT</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub01_1.html">ABOUT</a></li>
+                        <li><a href="./sub01_2.html">CONTACT</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="item">
+                        <span class="text">SERVICE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub02_1.html">DIGITAL MARKETING CONSULTING</a></li>
+                        <li><a href="./sub02_2.html">CONTENT DESIGN SEVICE</a></li>
+                        <li><a href="./sub02_3.html">CREATIVE MEDIA CONTENTS</a></li>
+                        <li><a href="./sub02_4.html"> VOUCHER </a></li>
+                    </ul>
+                </li>
+                <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                <li>
+                    <div class="item">
+                        <span class="text">CAREERS</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub04_1.html">BRICKS LIFE</a></li>
+                        <li><a href="./sub04_2.html">인재채용</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="item">
+                        <span class="text">NEWSROOM</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub05_1.html">NEWS</a></li>
+                    </ul>
+                </li>
+                <li><a href="./sub01_2.html" class="item"> <b class="textWrap"><span class="text">CONTACT</span></b></a></li>
+           </ul>
+       </section>
+       <!-- } 헤더 끝 -->
+
+     
+       <main id="smooth-wrapper" class="sub boardSec sec_top">
+            <article class="smooth-content">
+                <article class="boardArti basicBoardArti">
+                    <div class="inner">
+                        <div class="boardBanner">
+                            <div class="t1">Notice & News</div>
+                            <div class="t2">공지사항 & 뉴스</div>
+                        </div>
+                        <div class="menuBox">
+                            <ul class="menuList">
+                                <li>
+                                    <a href="#" class="item"><img src="./img/boardImg/settings.png" alt="관리자"/> <p class="txt">관리자</p></a>
+                                </li>
+                                <li>
+                                    <button type="button" class="item"><img src="./img/boardImg/search.png" alt="검색"/> <p class="txt">검색</p></button>
+                                    <div class="subMenu">
+                                        <div class="searchBox">
+                                            <select class="searchList">
+                                                <option value="제목">제목</option>
+                                                <option value="내용">내용</option>
+                                            </select>
+                                            <div class="iptBox">
+                                                <input type="text" placeholder="검색어를 입력해주세요." class="ipt"/>
+                                                <button class="searchBtn"><img src="./img/boardImg/search.png" alt="검색"/></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a href="./write.html" class="item"><img src="./img/boardImg/write.png" alt="글쓰기"/> <p class="txt">글쓰기</p></a>
+                                </li>
+                                <li>
+                                    <button type="button" class="item"><img src="./img/boardImg/threedot.png" alt="편집"/> <p class="txt">편집</p></button>
+                                    <ul class="subMenu">
+                                        <li><button type="button" class="item">선택삭제</button></li>
+                                        <li><a href="#" class="item2">선택복사</a></li>
+                                        <li><a href="#" class="item2">선택이동</a></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <ul class="basicList">
+                            <li class="boardTitle">
+                                <div class="item">
+                                    <div class="chk center">
+                                        <label class="allchk">
+                                            <input type="checkbox" />
+                                        </label>
+                                    </div>
+                                    <div class="number center">번호</div>
+                                    <div class="title center">제목</div>
+                                    <div class="writer center">글쓴이</div>
+                                    <div class="hit center">조회수</div>
+                                    <div class="date center">등록일</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center on">공지</div>
+                                    <div class="title">
+                                        <a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a>
+                                    </div>
+                                    <div class="writer center">최고관리자 최고관리자 최고관리자 최고관리자</div>
+                                    <div class="hit center">9,9999,9999,999</div>
+                                    <div class="date center">10-12-10-12 10-12-10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center on">공지</div>
+                                    <div class="title">
+                                        <div class="iconWrap">
+                                            <img src="./img/boardImg/replyIcon.png" alt="답변" class="icon"/>
+                                        </div>
+                                        <a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a>
+                                    </div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center on">공지</div>
+                                    <div class="title">
+                                        <div class="iconWrap">
+                                            <img src="./img/boardImg/replyIcon.png" alt="답변" class="icon"/>
+                                            <img src="./img/boardImg/secret.png" alt="비밀" class="icon" />
+                                        </div>
+                                        <a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a>
+                                    </div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">10</div>
+                                    <div class="title">
+                                        <a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a>
+                                        <div class="iconWrap">
+                                            <img src="./img/boardImg/heart.png" alt="HOT" class="icon"/>
+                                            <img src="./img/boardImg/file.png" alt="파일" class="icon" />
+                                            <img src="./img/boardImg/link.png" alt="링크" class="icon" />
+                                            <span class="reple">24</span>
+                                        </div>
+                                    </div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">9</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">8</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">7</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">6</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">5</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">4</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">3</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">2</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="item">
+                                    <div class="chk center"><input type="checkbox" /></div>
+                                    <div class="number center">1</div>
+                                    <div class="title"><a href="./view.html">제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다. 제목 영역입니다. 홈페이지가 오픈하였습니다.</a></div>
+                                    <div class="writer center">최고관리자</div>
+                                    <div class="hit center">9,999</div>
+                                    <div class="date center">10-12</div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+           
+                <!--개인정보처리방침-->
+                <section class="privacyPopup" id="privacyPopup">
+                    <div class="inner">
+                        <div class="contentWrap">
+                            <div class="titleBox">
+                                <span>개인정보 처리방침</span>
+                                <img src="./img/common/close-btn.png" alt="closeBtn" class="closeBtn">
+                            </div>
+                            <div class="contentBox">
+                                해당 홈페이지에 맞는 개인정보처리방침을 입력합니다.           
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- 푸터 시작 { -->
+                 <footer>
+                    <section class="contentBox">
+                        <div class="inner">
+                            <div class="halfBox">
+                                <div class="leftBox">
+                                    <img src="./img/header/black_logo.svg" alt="Red Bricks" class="logo" />
+                                    <ul class="infoList">
+                                        <li>(주)레드브릭스</li>
+                                        <li>대표자 : 김광연</li>
+                                        <li>대표번호 : 02-338-2799</li>
+                                        <li> FAX : 02-6280-2512</li>
+                                        <li>E-mail : service@redbricks.co.kr</li>
+                                        <li>주소 : 서울 금천구 벚꽃로 254 14층 1414호</li>
+                                    </ul>
+                                </div>
+                                <div class="rightBox">
+                                    <div class="title">Red Bricks SNS</div>
+                                    <ul class="snsList">
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                                <div class="snsName">instagram</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                                <div class="snsName">Youtube</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                                <div class="snsName">Project Man</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                                <div class="snsName">MoodStudio</div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="bottomSec">
+                        <div class="inner">
+                            <a href="#" class="privacy privacyPopupBtn">개인정보 처리방침</a>
+                            <div class="copy_right">ⓒ Red Bricks. All rights reserved</div>
+                        </div>
+                    </section>
+                </footer>
+                <!-- } 푸터 끝 -->
+
+           </article>
+       </main>
+    </body>
+</html>

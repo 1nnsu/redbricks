@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <script type="text/javascript" src="./script/ScrollToPlugin.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <!-- 패럴렉스 -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+        <!-- 유튜브 라이브러리 -->
+        <script src="https://unpkg.com/youtube-background@1.0.14/jquery.youtube-background.min.js"></script>
+    </head>
+    <body>
+        <!-- 헤더 시작 { -->
+         <!-- index 헤더 적용-->
+       <header class="main">
+           <div class="inner">
+               <a href="./index.html">
+                   <img src="./img/header/black_logo.svg" alt="Red Bricks" class="black logo"/>
+                   <img src="./img/header/white_logo.svg" alt="Red Bricks" class="white logo"/>
+               </a>
+               <ul class="menuList">
+                    <li>
+                        <a href="./sub02_1.html" class="item">SERVICE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub02_1.html">ONLINE MARKETING</a></li>
+                            <li><a href="./sub02_2.html">GLOBAL MARKETING</a></li>
+                            <li><a href="./sub02_3.html">Support for Small Businesses</a></li>
+                            <!-- <li><a href="./sub02_4.html"> VOUCHER </a></li> -->
+                        </ul>
+                    </li>
+                    <li><a href="./sub02_4.html"><div class="item">VOUCHER</div></a></li>
+                    <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                    <li>
+                        <a href="./sub01_1.html" class="item">ABOUT</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub01_1.html">ABOUT</a></li>
+                            <li><a href="./sub01_2.html">CONTACT</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./sub04_1.html" class="item">BRICKSLIFE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub04_1.html">사내문화</a></li>
+                            <li><a href="./sub04_2.html">인재채용</a></li>
+                            <li><a href="./sub05_1.html">News</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li>
+                        <a href="./sub05_1.html" class="item">NEWSROOM</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub05_1.html">NEWS</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./sub01_2.html" class="contactBtn"> <img src="./img/header/check_icon.svg" alt="v" class="icon white" /><img src="./img/header/balck_check_icon.svg" alt="v" class="icon black" /> <span class="text">CONTACT</span></a></li>
+                </ul>
+                <button type="button" class="slideMenuBtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+           </div>
+       </header>
+       <section class="mobileMenu">
+           <ul class="menuList">
+                <li>
+                    <div class="item">
+                        <span class="text">SERVICE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub02_1.html">ONLINE MARKETING</a></li>
+                        <li><a href="./sub02_2.html">GLOBAL MARKETING</a></li>
+                        <li><a href="./sub02_3.html">Support for Small Businesses</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="./sub02_4.html">
+                        <div class="item">
+                            <span class="text">VOUCHER</span>
+                            <!-- <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div> -->
+                        </div>
+                        <!-- <ul class="subMenu">
+                            <li><a href="./sub02_1.html">DIGITAL MARKETING CONSULTING</a></li>
+                            <li><a href="./sub02_2.html">CONTENT DESIGN SEVICE</a></li>
+                            <li><a href="./sub02_3.html">CREATIVE MEDIA CONTENTS</a></li>
+                            <li><a href="./sub02_4.html"> VOUCHER </a></li>
+                        </ul> -->
+                    </a>
+                </li>
+                <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                <li>
+                    <div class="item">
+                        <span class="text">ABOUT</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub01_1.html">ABOUT</a></li>
+                        <li><a href="./sub01_2.html">CONTACT</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="item">
+                        <span class="text">BRICKSLIFE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub04_1.html">사내문화</a></li>
+                        <li><a href="./sub04_2.html">인재채용</a></li>
+                        <li><a href="./sub05_1.html">News</a></li>
+                    </ul>
+                </li>
+                <li><a href="./sub01_2.html" class="item"> <b class="textWrap"><span class="text">CONTACT</span></b></a></li>
+           </ul>
+       </section>
+       <!-- 플로팅 메뉴 -->
+        <div class="floating_menu">
+            <ul>
+                <li class="f_list">
+                    <a href="./sub01_2.html">
+                        <div class="item">
+                            <img src="./img/main/floatingMenu/f_contact.png" alt="" class="f_icon">
+                            <p class="f_text">문의하기</p>
+                        </div>
+                    </a>
+                </li>
+                <li class="f_list">
+                    <a href="https://www.youtube.com/@redbricksworld" target="_blank">
+                        <div class="item">
+                            <img src="./img/main/floatingMenu/f_youtube.png" alt="" class="f_icon">
+                            <p class="f_text">미디어</p>
+                        </div>
+                    </a>
+                </li>
+                <li class="f_list">
+                    <a href="https://www.instagram.com/redbricks_marketing/" target="_blank">
+                        <div class="item">
+                            <img src="./img/main/floatingMenu/f_instagram.png" alt="" class="f_icon">
+                            <p class="f_text">인스타</p>
+                        </div>
+                    </a>
+                </li>
+                <li class="f_list">
+                    <a href="./sub02_4.html">
+                        <div class="item">
+                            <img src="./img/main/floatingMenu/f_voucher.png" alt="" class="f_icon">
+                            <p class="f_text">바우처</p>
+                        </div>
+                    </a>
+                </li>
+                <li class="toggleBtn">
+                    <div class="item2">
+                        <img src="./img/main/floatingMenu/closeBtn.png" alt="" class="close_icon">
+                        <img src="./img/main/floatingMenu/openBtn.png" alt="" class="open_icon on">
+                    </div>
+                </li>
+            </ul>
+        </div>
+       <!-- } 헤더 끝 -->
+
+    <!--개인정보처리방침-->
+    <section class="privacyPopup" id="privacyPopup">
+        <div class="inner">
+            <div class="contentWrap">
+                <div class="titleBox">
+                    <span>개인정보 처리방침</span>
+                    <img src="./img/common/close-btn.png" alt="closeBtn" class="closeBtn">
+                </div>
+                <div class="contentBox">
+                    해당 홈페이지에 맞는 개인정보처리방침을 입력합니다.           
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 푸터 시작 { -->
+
+     
+    <main id="smooth-wrapper" class="main">
+        <article class="smooth-content">
+            <section class="visualSec ani">
+                <div class="videoBg">
+                        <div data-vbg-autoplay="true" data-vbg="https://youtu.be/x0R8C_jEHPc?t=6"></div>
+                </div>
+                <div class="inner">
+                        <div class="t1">우리는 브랜드의 가능성을 믿습니다</div>
+                        <div class="t2">
+                            Red Bricks는 마케팅으로 <br/>
+                            브랜드가 자라나는 환경을 만듭니다.
+                        </div>
+                </div>
+            </section>
+            <section class="aboutSec ani">
+                <div class="inner">
+                    <div class="main_title1">
+                        국내외 브랜드가 다시 선택하는 마케팅
+                    </div>
+                    <!-- <div class="main_title2">지속적인 성장과 신뢰의 여정</div> -->
+                    <div class="content">
+                        <span>기획부터 실행까지</span> <br/>
+                        브랜드 맞춤형 성과를 만들어내는 <br/>
+                        <b>전문 마케팅 파트너입니다.</b>
+                    </div>
+
+                    <ul class="circle_list">
+                        <li>
+                            <div class="circle redBg"><span class="title"><b class="white_circle"><span class="barWrap"></span></b>Service</span></div>
+                        </li>
+                        <li>
+                                <div class="circle grayBg"><span class="title"><b class="white_circle"><span class="barWrap"><p class="bar"></p></span></b>Voucher</span></div>
+                            </li>
+                            <li>
+                                <div class="circle mintBg"><span class="title"><b class="white_circle"><span class="barWrap"><p class="bar"></p></span></b>Portfolio</span></div>
+                            </li>
+                    </ul>
+                </div>
+                <div class="bottomBox">
+                        <div class="grayBg">
+                            <div class="box">
+                                <div class="main_circle"></div>
+                                <div class="main_title2"><span class="count" data-count="2000">0</span><b>개</b></div>
+                                <div class="info">이상 국내 외 브랜드 협업</div>
+                            </div>
+                            <div class="box">
+                                <div class="main_circle"></div>
+                                <div class="main_title2"><b>평균</b><span class="count" data-count="120">0</span><b>%</b></div>
+                                <div class="info">이상 KPI 달성률</div>
+                            </div>
+                            <div class="box">
+                                <div class="main_circle"></div>
+                                <div class="main_title2"><span class="count" data-count="90">0</span><b>%</b></div>
+                                <div class="info">이상 재계약율</div>
+                            </div>
+                            <div class="box">
+                                <div class="main_circle"></div>
+                                <div class="main_title2"><span class="count" data-count="20">0</span><b>개국</b></div>
+                                <div class="info">이상 글로벌 캠페인 수행</div>
+                            </div>
+                        </div>
+                    </div>
+            </section>
+            <!-- 8/6 추가-->
+            <section class="portfolioSec">
+                <div class="inner">
+                    <p class="pf_title_text">Portfolio</p>
+                    <div class="pf_div">
+                        <ul class="pf_ul">
+                            <!-- 1줄 -->
+                            <li class="">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">GS포스트박스 SNS 매체 운영 진행</p>
+                            </li>
+                            <li class="">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">다방 브랜드 유튜브 콘텐츠 기획 및 제작</p>
+                            </li>
+                            <li class="marginTop_720">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">BAT코리아 기업문화 소개 영상</p>
+                            </li>
+                            <li class="marginTop_1250">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">인텔리지오 샌드댐 홍보 영상</p>
+                            </li>
+                            <!-- 2줄 -->
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">GS포스트박스 SNS 매체 운영 진행</p>
+                            </li>
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">다방 브랜드 유튜브 콘텐츠 기획 및 제작</p>
+                            </li>
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">BAT코리아 기업문화 소개 영상</p>
+                            </li>
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">인텔리지오 샌드댐 홍보 영상</p>
+                            </li>
+                            <!-- 3줄 -->
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">GS포스트박스 SNS 매체 운영 진행</p>
+                            </li>
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">다방 브랜드 유튜브 콘텐츠 기획 및 제작</p>
+                            </li>
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">BAT코리아 기업문화 소개 영상</p>
+                            </li>
+                            <li class="marginTop">
+                                <div class="imgBox"></div>
+                                <p class="pf_text">인텔리지오 샌드댐 홍보 영상</p>
+                            </li>
+                        </ul>
+                        <button class="pfBtn">View All +</button>
+                    </div>
+                </div>
+            </section>
+            <!-- <section class="paralSlideSection">
+                <div class="hiddenWrap">
+                    <div class="inner">
+                        <div class="titleBox">
+                            <div class="main_title2">Portfolio</div>
+                            <a href="#" class="moreBtn">View more +</a>
+                        </div>
+                    </div>
+                    <div class="slideBox">
+                        <div class="pnBtnWrap">
+                            <button type="button" class="pnBtn prevBtn">
+                                <img src="./img/main/paralSlideSection/prev_btn.svg" class="icon" alt="이전" />
+                            </button>
+                            <button type="button" class="pnBtn nextBtn">
+                                <img src="./img/main/paralSlideSection/next_btn.svg" class="icon" alt="다음" />
+                            </button>
+                        </div>
+
+                        <div class="slideWrap">
+                            <div class="swiper mySwiper">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <div class="item">
+                                                <div class="imgBox">
+                                                    <div class="realImg" style="background-image: url('./img/main/paralSlideSection/example.png');"></div>
+                                                </div>
+                                                <div class="slideTitle">
+                                                    <div class="title">
+                                                        밀리의 서재 바이럴 마케팅 진행
+                                                    </div>
+                                                    <div class="count">
+                                                        <span class="now">01</span><span class="gray"> / <b class="total">02</b></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <div class="item">
+                                                <div class="imgBox">
+                                                    <div class="realImg" style="background-image: url('./img/main/paralSlideSection/example.png');"></div>
+                                                </div>
+                                                <div class="slideTitle">
+                                                    <div class="title">
+                                                        밀리의 서재 바이럴 마케팅 진행
+                                                    </div>
+                                                    <div class="count">
+                                                        <span class="now">01</span><span class="gray"> / <b class="total">02</b></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <div class="item">
+                                                <div class="imgBox">
+                                                    <div class="realImg" style="background-image: url('./img/main/paralSlideSection/example.png');"></div>
+                                                </div>
+                                                <div class="slideTitle">
+                                                    <div class="title">
+                                                        밀리의 서재 바이럴 마케팅 진행
+                                                    </div>
+                                                    <div class="count">
+                                                        <span class="now">01</span><span class="gray"> / <b class="total">02</b></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <div class="item">
+                                                <div class="imgBox">
+                                                    <div class="realImg" style="background-image: url('./img/main/paralSlideSection/example.png');"></div>
+                                                </div>
+                                                <div class="slideTitle">
+                                                    <div class="title">
+                                                        밀리의 서재 바이럴 마케팅 진행
+                                                    </div>
+                                                    <div class="count">
+                                                        <span class="now">01</span><span class="gray"> / <b class="total">02</b></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <div class="item">
+                                                <div class="imgBox">
+                                                    <div class="realImg" style="background-image: url('./img/main/paralSlideSection/example.png');"></div>
+                                                </div>
+                                                <div class="slideTitle">
+                                                    <div class="title">
+                                                        밀리의 서재 바이럴 마케팅 진행
+                                                    </div>
+                                                    <div class="count">
+                                                        <span class="now">01</span><span class="gray"> / <b class="total">02</b></span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bar"></div>
+                </div>
+            </section> -->
+            <section class="logoSlideSec">
+                <!--관리자 등록-->
+                <article class="logoWrap">
+                    <ul class="logoList">
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_2.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_3.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_4.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_5.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_6.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_2.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_3.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_4.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_5.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_6.png" alt="로고" class="logo" />
+                        </li>
+                        <!-- <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_2.png" alt="로고" class="logo" />
+                        </li> -->
+                    </ul>
+                    <ul class="logoList">
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_7.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_8.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_9.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_10.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_11.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_12.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_7.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_8.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_9.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_10.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_11.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_12.png" alt="로고" class="logo" />
+                        </li>
+                        <!-- <li>
+                            <img src="./img/main/logoSlideSec/logo_13.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_14.png" alt="로고" class="logo" />
+                        </li> -->
+                    </ul>
+                    <ul class="logoList">
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_13.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_14.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_15.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_16.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_17.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_18.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_13.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_14.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_15.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_16.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_17.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_18.png" alt="로고" class="logo" />
+                        </li>
+                        <!-- <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li> -->
+                    </ul>
+                    <ul class="logoList">
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_19.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_20.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_21.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_22.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_23.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_24.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_19.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_20.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_21.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_22.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_23.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_24.png" alt="로고" class="logo" />
+                        </li>
+                        <!-- <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li> -->
+                    </ul>
+                    <ul class="logoList">
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_25.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_26.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_27.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_28.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_29.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_30.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_25.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_26.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_27.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_28.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_29.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_30.png" alt="로고" class="logo" />
+                        </li>
+                        <!-- <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li> -->
+                    </ul>
+                    <ul class="logoList">
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_31.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_32.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_33.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_34.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_35.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_36.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_31.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_32.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_33.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_34.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_35.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_36.png" alt="로고" class="logo" />
+                        </li>
+                        <!-- <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li>
+                        <li>
+                            <img src="./img/main/logoSlideSec/logo_1.png" alt="로고" class="logo" />
+                        </li> -->
+                    </ul>
+                </article>
+                <div class="inner">
+                    <div class="contentWrap">
+                        <div class="title1">수많은 기업이 레드브릭스를 통해<br/>마케팅의 시작을 성공적으로 내딛었습니다. </div>
+                        <div class="btnWrap">
+                            <a href="sub01_2.html" class="item">바로 문의하기</a>
+                            <a href="sub03_1.html" class="item redBg">포트폴리오 보기</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+
+            <section class="howRedBricksSection">
+                <ul class="textList">
+                    <li>
+                        <div class="textBox redBg"> <span class="circle"></span> How Red Bricks Work? <span class="circle"></span> </div>
+                    </li>
+                    <li>
+                        <div class="textBox mintBg"> <span class="circle"></span> How Red Bricks Work? <span class="circle"></span> </div>
+                    </li>
+                </ul>
+            </section>
+            <section class="quadrangleSection">
+                <div class="inner">
+                    <div class="halfBox">
+                        <div class="box">
+                            <a href="" class="imgItem" onclick="return false;">
+                                <img src="./img/main/quadrangleSection/img.jpg" alt="배경이미지" class="background" />
+                                <div class="contentBox">
+                                    <div class="t1">Red Bricks 인터뷰</div>
+                                    <div class="viewMore">
+                                        <span class="txt">View more</span>
+                                        <img src="./img/main/quadrangleSection/more_btn.svg" alt="더보기" class="icon" />
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="box">
+                            <ul class="itemList">
+                                <li>
+                                    <div class="item">
+                                        <div class="title">Think Like a Creator</div>
+                                        <div class="content">
+                                            기획부터 실행까지, 주도적으로 일합니다
+                                        </div>
+                                        <!-- <div class="viewMore">
+                                            <span class="txt">View more</span>
+                                            <img src="./img/main/quadrangleSection/more_btn.svg" alt="더보기" class="icon" />
+                                        </div> -->
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item">
+                                        <div class="title">Freedom Drives Ideas</div>
+                                        <div class="content">
+                                            수평적이고 유연한 문화 속에서 <br/>
+                                            아이디어가 자랍니다
+                                        </div>
+                                        <!-- <div class="viewMore">
+                                            <span class="txt">View more</span>
+                                            <img src="./img/main/quadrangleSection/more_btn.svg" alt="더보기" class="icon" />
+                                        </div> -->
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item">
+                                        <div class="title">Efficiency Over Formality</div>
+                                        <div class="content">
+                                            비효율은 줄이고, 본질에 집중합니다
+                                        </div>
+                                        <!-- <div class="viewMore">
+                                            <span class="txt">View more</span>
+                                            <img src="./img/main/quadrangleSection/more_btn.svg" alt="더보기" class="icon" />
+                                        </div> -->
+                                    </div>
+                                </li>
+                                <li>
+                                    <div class="item">
+                                        <div class="title">Create Bold, Stay Sharp</div>
+                                        <div class="content">
+                                            변화에 빠르게 반응하고, 먼저 움직입니다
+                                        </div>
+                                        <!-- <div class="viewMore">
+                                            <span class="txt">View more</span>
+                                            <img src="./img/main/quadrangleSection/more_btn.svg" alt="더보기" class="icon" />
+                                        </div> -->
+                                    </div>
+                                </li>
+                            </ul>
+                            <a href="./sub04_1.html" class="blackBtn">Red Bricks 자세히보기</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="positiveSection">
+                <div class="bgDiv" style="background-image: url('./img/main/positiveSection/background.jpg');"></div>
+                <div class="blackBg"></div>
+                <div class="inner">
+                    <div class="contentWrap">
+                        <div class="titleWrap">
+                            <span class="mint mint1">T</span><span class="front">r</span><span>u</span><span>s</span><span>t</span><span>e</span><span>d</span>
+                            <span class="red red1"><b>C</b></span><span class="front front_m">a</span><span>m</span><span>p</span><span>a</span><span>i</span><span>g</span><span>n</span><span>s,</span><br/>
+                            <span class="mint mint2">P</span><span class="front">r</span><span>o</span><span>v</span><span>e</span><span>n</span>
+                            <span class="red red2"><b>R</span><span class="front rfront">e</span><span>s</span><span>u</span><span>l</span><span>t</span><span>s</span>
+                        </div>
+                        <div class="content">
+                            기획은 브랜드에 맞게, 실행은 시장과 타겟에 따라.<br/>
+                            레드브릭스는 결과로 말합니다.
+                        </div>
+                        <a href="./sub01_1.html" class="moreBtn">
+                            <img src="./img/main/positiveSection/icon.svg" alt="자세히보기" class="icon" />
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+
+        
+            <footer>
+                <section class="contentBox">
+                    <div class="inner">
+                        <div class="halfBox">
+                            <div class="leftBox">
+                                <img src="./img/header/black_logo.svg" alt="Red Bricks" class="logo" />
+                                <ul class="infoList">
+                                    <li>(주)레드브릭스</li>
+                                    <li>대표자 : 김광연</li>
+                                    <li>대표번호 : 02-338-2799</li>
+                                    <li> FAX : 02-6280-2512</li>
+                                    <li>E-mail : service@redbricks.co.kr</li>
+                                    <li>주소 : 서울 금천구 벚꽃로 254 14층 1414호</li>
+                                </ul>
+                            </div>
+                            <div class="rightBox">
+                                <div class="title">Red Bricks SNS</div>
+                                <ul class="snsList">
+                                    <li>
+                                        <a href="https://www.instagram.com/redbricks_marketing/" target="_blank">
+                                            <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                            <div class="snsName">instagram</div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.youtube.com/@redbricksworld" target="_blank">
+                                            <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                            <div class="snsName">Youtube</div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.youtube.com/@projectman6396" target="_blank">
+                                            <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                            <div class="snsName">Project Man</div>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.instagram.com/moodstudio_official/" target="_blank">
+                                            <img src="./img/footer/youtube_icon.svg" alt="인스타그램" class="icon" />
+                                            <div class="snsName">MoodStudio</div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <section class="bottomSec">
+                    <div class="inner">
+                        <a href="#" class="privacy privacyPopupBtn">개인정보 처리방침</a>
+                        <div class="copy_right">ⓒ Red Bricks. All rights reserved</div>
+                    </div>
+                </section>
+            </footer>
+            <!-- } 푸터 끝 -->
+
+        </article>
+    </main>
+
+      
+
+    </body>
+</html>

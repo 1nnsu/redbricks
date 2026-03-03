@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <script type="text/javascript" src="./script/ScrollToPlugin.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <!-- 패럴렉스 -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+        <!-- 유튜브 라이브러리 -->
+        <script src="https://unpkg.com/youtube-background@1.0.14/jquery.youtube-background.min.js"></script>
+    </head>
+    <body>
+        <!-- 헤더 시작 { -->
+       <header class="whiteBg2">
+           <div class="inner">
+               <a href="./index.html">
+                   <img src="./img/header/black_logo.svg" alt="Red Bricks" class="black logo"/>
+                   <img src="./img/header/white_logo.svg" alt="Red Bricks" class="white logo"/>
+               </a>
+               <ul class="menuList">
+                    <li>
+                        <a href="./sub02_1.html" class="item">SERVICE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub02_1.html">DIGITAL MARKETING <br/>CONSULTING</a></li>
+                            <li><a href="./sub02_2.html">CONTENT DESIGN <br/>SEVICE</a></li>
+                            <li><a href="./sub02_3.html">CREATIVE MEDIA <br/>CONTENTS</a></li>
+                            <!-- <li><a href="./sub02_4.html"> VOUCHER </a></li> -->
+                        </ul>
+                    </li>
+                    <li><a href="./sub02_4.html"><div class="item">VOUCHER</div></a></li>
+                    <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                    <li>
+                        <a href="./sub01_1.html" class="item">ABOUT</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub01_1.html">ABOUT</a></li>
+                            <li><a href="./sub01_2.html">CONTACT</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./sub04_1.html" class="item">BRICKSLIFE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub04_1.html">사내문화</a></li>
+                            <li><a href="./sub04_2.html">인재채용</a></li>
+                            <li><a href="./sub05_1.html">News</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li>
+                        <a href="./sub05_1.html" class="item">NEWSROOM</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub05_1.html">NEWS</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./sub01_2.html" class="contactBtn"> <img src="./img/header/check_icon.svg" alt="v" class="icon white" /><img src="./img/header/balck_check_icon.svg" alt="v" class="icon black" /> <span class="text">CONTACT</span></a></li>
+                </ul>
+                <button type="button" class="slideMenuBtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+           </div>
+       </header>
+       <section class="mobileMenu">
+           <ul class="menuList">
+                <li>
+                    <div class="item">
+                        <span class="text">SERVICE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub02_1.html">DIGITAL MARKETING <br/>CONSULTING</a></li>
+                        <li><a href="./sub02_2.html">CONTENT DESIGN <br/>SEVICE</a></li>
+                        <li><a href="./sub02_3.html">CREATIVE MEDIA <br/>CONTENTS</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="./sub02_4.html">
+                        <div class="item">
+                            <span class="text">VOUCHER</span>
+                            <!-- <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div> -->
+                        </div>
+                        <!-- <ul class="subMenu">
+                            <li><a href="./sub02_1.html">DIGITAL MARKETING CONSULTING</a></li>
+                            <li><a href="./sub02_2.html">CONTENT DESIGN SEVICE</a></li>
+                            <li><a href="./sub02_3.html">CREATIVE MEDIA CONTENTS</a></li>
+                            <li><a href="./sub02_4.html"> VOUCHER </a></li>
+                        </ul> -->
+                    </a>
+                </li>
+                <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                <li>
+                    <div class="item">
+                        <span class="text">ABOUT</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub01_1.html">ABOUT</a></li>
+                        <li><a href="./sub01_2.html">CONTACT</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="item">
+                        <span class="text">BRICKSLIFE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub04_1.html">사내문화</a></li>
+                        <li><a href="./sub04_2.html">인재채용</a></li>
+                        <li><a href="./sub05_1.html">News</a></li>
+                    </ul>
+                </li>
+                <li><a href="./sub01_2.html" class="item"> <b class="textWrap"><span class="text">CONTACT</span></b></a></li>
+           </ul>
+       </section>
+       <!-- } 헤더 끝 -->
+
+     
+       <main id="smooth-wrapper" class="sub sub04 sub04_2 sec_top">
+        <article class="smooth-content">
+            <section class="contentSection">
+                <div class="inner">
+                    <div class="halfBox">
+                        <div class="titleDiv">
+                            <h1 class="main_title2">채용안내</h1>
+                            <!-- <div class="main_subTitle">
+                                FAQ
+                            </div> -->
+                        </div>
+                        <div class="rightBox">
+                            <div class="contentWrap">
+                                <div class="talent_div">
+                                    <div class="talent_banner">
+                                        <p class="b_text_1">
+                                            기획하는 인재
+                                        </p>
+                                        <p class="b_text_2">
+                                            레드브릭스는 빠르게 변화하는 시장 속에서 <br class="moBr"> 전략적으로 움직일 수 있는 기획형 인재를 기다립니다.
+                                        </p>
+                                    </div>
+                                    <p class="talent_title">우리가 함께하고 싶은 사람</p>
+                                    <ul class="talent_ul">
+                                        <li class="">
+                                            <div class="item">
+                                                <img src="./img/sub/sub04_2/img1.png" alt="" class="talentImg">
+                                                <p class="text_1">CREATIVE</p>
+                                                <p class="text_2">
+                                                    독창적이고 유용한 것을 <br/>
+                                                    만들어내는 능력
+                                                </p>
+                                            </div>
+                                        </li>
+                                        <li class="">
+                                            <div class="item">
+                                                <img src="./img/sub/sub04_2/img2.png" alt="" class="talentImg">
+                                                <p class="text_1">ACTIVE</p>
+                                                <p class="text_2">
+                                                    스스로 문제를 <br/>
+                                                    정의하고 해결하는 자세
+                                                </p>
+                                            </div>
+                                        </li>
+                                        <li class="">
+                                            <div class="item">
+                                                <img src="./img/sub/sub04_2/img3.png" alt="" class="talentImg">
+                                                <p class="text_1">FLEXIBLE</p>
+                                                <p class="text_2">
+                                                    고정관념에서 벗어나  <br/>
+                                                    자유롭게 사고하는 태도
+                                                </p>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <p class="talent_title">
+                                        레드브릭스의 채용은 조금 다릅니다 <br/>
+                                        <span class="sub_title">
+                                            역할보다 역량, 경력보다 가능성을 봅니다
+                                        </span>
+                                    </p>
+                                    <ul class="talent_ul_2">
+                                        <li class="">
+                                            <p class="ul_2_text">
+                                                우리는 단지 '채용'이 아니라, <br class="moBr"> <b>함께 성장할 파트너를 찾는 일</b>이라 믿습니다.
+                                            </p>
+                                        </li>
+                                        <li class="">
+                                            <p class="ul_2_text">
+                                                포지션에 맞는 지원보다, <br class="moBr"> <b>기회를 새롭게 정의할 수 있는 사람</b>을 기다립니다.
+                                            </p>
+                                        </li>
+                                        <li class="">
+                                            <p class="ul_2_text">
+                                                <b>단일한 직무보다 융합적인 역할</b>을 <br class="moBr"> 수행할 수 있는 분이라면 더욱 환영합니다.
+                                            </p>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="contentWrap">
+                                <div class="dotTitle">채용 절차</div>
+                                <div class="contentDiv">
+                                    <ul class="dotList">
+                                        <li>
+                                            <div class="item" style="background-image: url('./img/sub/sub04_2/icon1.svg');"></div>
+                                            <div class="text">서류전형</div>
+                                        </li>
+                                        <li>
+                                            <div class="item" style="background-image: url('./img/sub/sub04_2/icon2.svg');"></div>
+                                            <div class="text">1차 인터뷰</div>
+                                        </li>
+                                        <li>
+                                            <div class="item" style="background-image: url('./img/sub/sub04_2/icon3.svg');"></div>
+                                            <div class="text">2차 인터뷰</div>
+                                        </li>
+                                        <li>
+                                            <div class="item" style="background-image: url('./img/sub/sub04_2/icon4.svg');"></div>
+                                            <div class="text">처우 협의</div>
+                                        </li>
+                                        <li>
+                                            <div class="item" style="background-image: url('./img/sub/sub04_2/icon5.svg');"></div>
+                                            <div class="text">최종 합격</div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="contentWrap">
+                                <div class="dotTitle">안내사항</div>
+                                <div class="contentDiv">
+                                    <div class="grayBgDiv">
+                                        <p class="dot">전형별 상세 절차는 합격자 분들께 개별적으로 안내해 드립니다.</p>
+                                        <p class="dot">채용 절차는 상황에 따라 일부 변동이 발생할 수 있으며, 각 전형의 결과는 합격여부에 관계없이 메일로 안내드립니다.</p>
+                                        <p class="dot">1차 인터뷰는 실무 역량과 업무 경험을 중점적으로 다룹니다. (1시간 가량 소요)</p>
+                                        <p class="dot">2차 인터뷰는 지원자의 비전과 레드브릭스의 문화를 중점적으로 다룹니다. (1시간 가량 소요)</p>
+                                        <p class="dot">최종 인터뷰가 마무리된 이후 처우와 입사 일정을 협의합니다.</p>
+                                        <p class="dot">학력, 경력사항 등 입사지원서 기재사항이 사실과 다를 경우 합격이 취소될 수 있습니다.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="halfBox">
+                        <div class="titleDiv">
+                            <div class="main_subTitle">채용안내</div>
+                            <h1 class="main_title2">FAQ</h1>
+                        </div>
+                        <div class="rightBox">
+                            <div class="contentWrap">
+                                <ul class="tabList">
+                                    <li>
+                                        <button type="button" class="item active">지원 과정 안내</button>
+                                    </li>
+                                    <li>
+                                        <button type="button" class="item">전형 과정 안내</button>
+                                    </li>
+                                    <li>
+                                        <button type="button" class="item">기타 안내</button>
+                                    </li>
+                                </ul>
+                               <ul class="contentList">
+                                   <li class="active">
+                                        <ul class="qnaList">
+                                            <li class="">
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                        인턴도 정규직 전환 기회가 있나요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                        네. 인턴십 수료 후 평가를 거쳐 정규직 전환 기회가 있으며, 실제로 전환 사례가 다수 존재합니다. 
+                                                        레드브릭스는 사내 신입 채용의 주요 방식 중 하나로서 인턴십을 고려하고 있어 인턴십에 적극적인 자세로 임합니다.
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                        포트폴리오는 꼭 제출해야 하나요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                         직무별로 요구 수준은 다르지만, 마케터·디자이너·영상 직군은 반드시 포트폴리오 제출을 권장합니다. 
+                                                            형식은 자유이며, 실제 진행한 업무 및 결과물 중심으로 간결하게 정리해 주세요.
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <!-- <li>
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                        2개 이상의 공고에 중복 지원이 가능한가요? 
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                        중복지원에 대한 제한은 없습니다. 다만 서류 검토 후 가장 적합한 것으로 판단되는 하나의 포지션으로 배치되며,
+                                                        이후 과정부터는 해당 포지션에 한하여 전형이 진행됩니다.
+                                                    </div>
+                                                </div>
+                                            </li> -->
+                                        </ul>
+                                   </li>
+                                   <li>
+                                        <ul class="qnaList">
+                                            <li class="">
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                         레드브릭스 면접은 어떤 방식으로 진행되나요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                        경험 기반 질문 위주로 진행되며, 포트폴리오를 중심으로 대화하는 시간도 포함됩니다. 
+                                                        지원자가 회사에 대하여 궁금한 내용을 질의할 수 있는 시간도 제공되니 문의사항이 있다면 질의해주셔도 됩니다.
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                         면접에서 가장 중요하게 보는 포인트는 무엇인가요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                         ‘일에 대한 태도’, ‘콘텐츠 감각’, ‘팀워크에 대한 이해’입니다. 
+                                                        해당 직무에 대한 경험과 역량, 트렌드에 대한 생각, 협업에 대한 고민을 보여주세요.
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <!-- <li>
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                        2개 이상의 공고에 중복 지원이 가능한가요? 
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                        중복지원에 대한 제한은 없습니다. 다만 서류 검토 후 가장 적합한 것으로 판단되는 하나의 포지션으로 배치되며,
+                                                        이후 과정부터는 해당 포지션에 한하여 전형이 진행됩니다.
+                                                    </div>
+                                                </div>
+                                            </li> -->
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <ul class="qnaList">
+                                            <li class="">
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                         실제로 유연출퇴근제 잘 지켜지나요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                         네, 구성원 대부분이 8~10시 사이 자율적으로 출근하고 8시간 근무 후 퇴근합니다. 
+                                                        업무 효율을 중요하게 생각하며 야근은 가급적 하지 않도록 관리자선에서 제한됩니다. 
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                         사내 교육이나 성장 기회가 있나요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                         다양한 내·외부 교육 및 전시회·박람회 참가 기회를 제공합니다. 
+                                                        원하는 분야가 있다면 팀에서 함께 논의하고 적극 지원합니다. 
+                                                        현재 교육 전문기업과 협력하여 전문적인 사내 교육 커리큘럼을 제공하고 있습니다. 
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li>
+                                                <div class="itemWrap">
+                                                    <div class="qBox qnaBox">
+                                                        자랑거리는 무엇인가요?
+                                                    </div>
+                                                    <div class="aBox qnaBox">
+                                                         클라이언트와의 긴밀한 파트너십, 그리고 콘텐츠를 직접 기획부터 제작까지 완결하는 역량입니다. 
+                                                        성과 중심으로 일하면서도 팀의 ‘온도’를 지켜나가는 기업 문화를 유지하고 있습니다.
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                   </li>
+                               </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+       
+                <!--개인정보처리방침-->
+                <section class="privacyPopup" id="privacyPopup">
+                    <div class="inner">
+                        <div class="contentWrap">
+                            <div class="titleBox">
+                                <span>개인정보 처리방침</span>
+                                <img src="./img/common/close-btn.png" alt="closeBtn" class="closeBtn">
+                            </div>
+                            <div class="contentBox">
+                                해당 홈페이지에 맞는 개인정보처리방침을 입력합니다.           
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- 푸터 시작 { -->
+                 <footer>
+                    <section class="contentBox">
+                        <div class="inner">
+                            <div class="halfBox">
+                                <div class="leftBox">
+                                    <img src="./img/header/black_logo.svg" alt="Red Bricks" class="logo" />
+                                    <ul class="infoList">
+                                        <li>(주)레드브릭스</li>
+                                        <li>대표자 : 김광연</li>
+                                        <li>대표번호 : 02-338-2799</li>
+                                        <li> FAX : 02-6280-2512</li>
+                                        <li>E-mail : service@redbricks.co.kr</li>
+                                        <li>주소 : 서울 금천구 벚꽃로 254 14층 1414호</li>
+                                    </ul>
+                                </div>
+                                <div class="rightBox">
+                                    <div class="title">Red Bricks SNS</div>
+                                    <ul class="snsList">
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                                <div class="snsName">instagram</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                                <div class="snsName">Youtube</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                                <div class="snsName">Project Man</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                                <div class="snsName">MoodStudio</div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="bottomSec">
+                        <div class="inner">
+                            <a href="#" class="privacy privacyPopupBtn">개인정보 처리방침</a>
+                            <div class="copy_right">ⓒ Red Bricks. All rights reserved</div>
+                        </div>
+                    </section>
+                </footer>
+                <!-- } 푸터 끝 -->
+
+           </article>
+       </main>
+    </body>
+</html>

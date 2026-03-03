@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, user-scalable=no">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+        <!--스타일-->
+        <link rel="stylesheet" href="./style/default.css">
+        <link rel="stylesheet" href="./style/font.css">
+        <link rel="stylesheet" href="./style/style.css">
+        <link rel="stylesheet" href="./style/swiper.min.css">
+        <link rel="stylesheet" href="./style/year_animation.css">
+        <link rel="stylesheet" href="./style/customBoard.css">
+        <!--스크립트-->
+        <script type="text/javascript" src="./script/script.js"></script>
+        <script type="text/javascript" src="./script/swiper.min.js"></script>
+        <script type="text/javascript" src="./script/customBoard.js"></script>
+        <script type="text/javascript" src="./script/common_jp.js"></script>
+        <script type="text/javascript" src="./script/ScrollToPlugin.min.js"></script>
+        <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollSmoother.min.js"></script>
+        <!--폰트-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <!-- 패럴렉스 -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.1/ScrollToPlugin.min.js"></script>
+        <!-- 유튜브 라이브러리 -->
+        <script src="https://unpkg.com/youtube-background@1.0.14/jquery.youtube-background.min.js"></script>
+    </head>
+    <body>
+        <!-- 헤더 시작 { -->
+       <header class="whiteOpacityBg">
+           <div class="inner">
+               <a href="./index.html">
+                   <img src="./img/header/black_logo.svg" alt="Red Bricks" class="black logo"/>
+                   <img src="./img/header/white_logo.svg" alt="Red Bricks" class="white logo"/>
+               </a>
+               <ul class="menuList">
+                    <li>
+                        <a href="./sub02_1.html" class="item">SERVICE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub02_1.html">DIGITAL MARKETING <br/>CONSULTING</a></li>
+                            <li><a href="./sub02_2.html">CONTENT DESIGN <br/>SEVICE</a></li>
+                            <li><a href="./sub02_3.html">CREATIVE MEDIA <br/>CONTENTS</a></li>
+                            <!-- <li><a href="./sub02_4.html"> VOUCHER </a></li> -->
+                        </ul>
+                    </li>
+                    <li><a href="./sub02_4.html"><div class="item">VOUCHER</div></a></li>
+                    <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                    <li>
+                        <a href="./sub01_1.html" class="item">ABOUT</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub01_1.html">ABOUT</a></li>
+                            <li><a href="./sub01_2.html">CONTACT</a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="./sub04_1.html" class="item">BRICKSLIFE</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub04_1.html">사내문화</a></li>
+                            <li><a href="./sub04_2.html">인재채용</a></li>
+                            <li><a href="./sub05_1.html">News</a></li>
+                        </ul>
+                    </li>
+                    <!-- <li>
+                        <a href="./sub05_1.html" class="item">NEWSROOM</a>
+                        <ul class="subMenu">
+                            <li><a href="./sub05_1.html">NEWS</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./sub01_2.html" class="contactBtn"> <img src="./img/header/check_icon.svg" alt="v" class="icon white" /><img src="./img/header/balck_check_icon.svg" alt="v" class="icon black" /> <span class="text">CONTACT</span></a></li>
+                </ul>
+                <button type="button" class="slideMenuBtn">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+           </div>
+       </header>
+       <section class="mobileMenu">
+           <ul class="menuList">
+                <li>
+                    <div class="item">
+                        <span class="text">SERVICE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub02_1.html">DIGITAL MARKETING <br/>CONSULTING</a></li>
+                        <li><a href="./sub02_2.html">CONTENT DESIGN <br/>SEVICE</a></li>
+                        <li><a href="./sub02_3.html">CREATIVE MEDIA <br/>CONTENTS</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="./sub02_4.html">
+                        <div class="item">
+                            <span class="text">VOUCHER</span>
+                            <!-- <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div> -->
+                        </div>
+                        <!-- <ul class="subMenu">
+                            <li><a href="./sub02_1.html">DIGITAL MARKETING CONSULTING</a></li>
+                            <li><a href="./sub02_2.html">CONTENT DESIGN SEVICE</a></li>
+                            <li><a href="./sub02_3.html">CREATIVE MEDIA CONTENTS</a></li>
+                            <li><a href="./sub02_4.html"> VOUCHER </a></li>
+                        </ul> -->
+                    </a>
+                </li>
+                <li><a href="./sub03_1.html"><div class="item">PORTFOLIO</div></a></li>
+                <li>
+                    <div class="item">
+                        <span class="text">ABOUT</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub01_1.html">ABOUT</a></li>
+                        <li><a href="./sub01_2.html">CONTACT</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="item">
+                        <span class="text">BRICKSLIFE</span>
+                        <div class="plus_minus"><span class="bar"></span><span class="bar"></span></div>
+                    </div>
+                    <ul class="subMenu">
+                        <li><a href="./sub04_1.html">사내문화</a></li>
+                        <li><a href="./sub04_2.html">인재채용</a></li>
+                        <li><a href="./sub05_1.html">News</a></li>
+                    </ul>
+                </li>
+                <li><a href="./sub01_2.html" class="item"> <b class="textWrap"><span class="text">CONTACT</span></b></a></li>
+           </ul>
+       </section>
+       <!-- } 헤더 끝 -->
+
+     
+       <main id="smooth-wrapper" class="sub sub02 sub02_1">
+        <article class="smooth-content">
+            <section class="subBannerSec" style="background-image: url('./img/sub/sub02_1/background.jpg');">
+                <div class="bar bar1"></div>
+                <div class="bar bar2"></div>
+                <div class="inner">
+                    <ul class="service_ul">
+                        <li class="on">
+                            <a href="./sub02_1.html">
+                                <div class="item">
+                                    <p class="text_1">온라인 마케팅</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./sub02_2.html">
+                                <div class="item">
+                                    <p class="text_1">글로벌 마케팅</p>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="./sub02_3.html">
+                                <div class="item">
+                                    <p class="text_1">소상공인 지원</p>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                    <div class="t1">ONLINE MARKETING</div>
+                    <h1 class="t2">온라인 마케팅</h1>
+                    <div class="content">
+                        지금의 마케팅보다 한 발 앞선 기획. <br/>
+                        마케팅 전략부터 디자인, 영상 콘텐츠까지 직접 수행합니다.
+                    </div>
+                </div>
+            </section>
+            <section class="contentTitleSec">
+                <div class="inner">
+                    <div class="subTitle">
+                        마케팅은 전략으로 시작해<br/>
+                        <span class="text_red">실행으로 증명됩니다.</span>
+                    </div>
+                    <div class="subContent">
+                        광고집행, 소셜 채널 운영, 숏폼 콘텐츠, <br/>
+                        인플루언서 캠페인, 라이브커머스까지
+                    </div>
+                    <div class="subContent subContent2">
+                        고객사의 성공을 위한 <br/>
+                        <span class="text_under_red">최적의 마케팅 솔루션을 제공합니다.</span> 
+                        
+
+                    </div>
+                </div>
+            </section>
+            <!-- <section class="halfImgBox">
+                <div class="imgBox">
+                    <img class="imgBg" style="background-image: url('./img/sub/sub02_1/background2.jpg');" />
+                </div>  
+                <div class="circleWrap">
+                    <img src="./img/sub/sub02_1/circle1.svg" alt="디지털 마케팅 광고 집행" class="content content1" />
+                    <img src="./img/sub/sub02_1/circle2.svg" alt="소셜 채널 운영" class="content content2" />
+                    <img src="./img/sub/sub02_1/circle3.svg" alt="인플루언서/유튜버 마케팅" class="content content3" />
+                    <img src="./img/sub/sub02_1/circle4.svg" alt="퍼포먼스 마케팅" class="content content4" />
+                </div>
+            </section> -->
+            <section class="bannerSec">
+                <div class="inner">
+                    <p class="text_1">
+                        브랜드 요청에 따라 목표와 예산에 맞춰 유연하게 대응합니다. 
+                    </p>
+                </div>
+            </section>
+            <section class="redBoxSec">
+                <div class="inner">
+                    <ul>
+                        <li class="list1">
+                            <div class="item">
+                                <p class="text_1">
+                                    디지털 마케팅 <br/>
+                                    컨설팅
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list1">
+                            <div class="item">
+                                <p class="text_1">
+                                    브랜드 콘텐츠 <br/>
+                                    방향성 기획
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list1">
+                            <div class="item">
+                                <p class="text_1">
+                                    광고 집행
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list1">
+                            <div class="item">
+                                <p class="text_1">
+                                    SNS채널 운영
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list2">
+                            <div class="item">
+                                <p class="text_1">
+                                    SNS콘텐츠 <br/>
+                                    디자인
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list2">
+                            <div class="item">
+                                <p class="text_1">
+                                    광고·홍보물<br/>
+                                    디자인
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list2">
+                            <div class="item">
+                                <p class="text_1">
+                                    캐릭터 활용 <br/>
+                                    콘텐츠 제작
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list2">
+                            <div class="item">
+                                <p class="text_1">
+                                    라이브커머스
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list3">
+                            <div class="item">
+                                <p class="text_1">
+                                    숏폼 콘텐츠 <br/>
+                                    기획 및 제작
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list3">
+                            <div class="item">
+                                <p class="text_1">
+                                    광고/브랜드 <br/>
+                                    홍보영상 제작
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list3">
+                            <div class="item">
+                                <p class="text_1">
+                                    인터뷰/기업소개 <br/>
+                                    영상제작
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list3">
+                            <div class="item">
+                                <p class="text_1">
+                                    인플루언서/크리에이터 <br/>
+                                    협업 영상제작
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list4">
+                            <div class="item">
+                                <p class="text_1">
+                                    해외 전시회 <br/>
+                                    마케팅
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list4">
+                            <div class="item">
+                                <p class="text_1">
+                                    바우처 <br/>
+                                    서비스 제공
+                            </div>
+                        </li>
+                        <li class="list4">
+                            <div class="item">
+                                <p class="text_1">
+                                    소상공인 <br/>
+                                    지원사업 수행
+                                </p>
+                            </div>
+                        </li>
+                        <li class="list4">
+                            <div class="item">
+                                <p class="text_1">
+                                    정부지원사업 <br/>
+                                    인큐베이팅
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                    <!-- <p class="text_2">
+                        브랜드 요청에 따라 <br/>
+                        <b>이 외의 서비스도 목표와 예산에 맞춰 유연하게 대응합니다.</b>
+                    </p> -->
+                </div>
+            </section>
+            <section class="onlineSec">
+                <div class="inner">
+                    <p class="text_1">
+                        레드브릭스는 온라인 마케팅을 넘어, <br/>
+                        오프라인과 글로벌 현장까지 함께합니다.
+                    </p>
+                    <div class="onlineBox">
+                        <img src="./img/sub/sub02_1/sub02_1_img.png" alt="" class="online_img">
+                        <div class="textBox">
+                            <p class="t1">
+                                레드브릭스는 마케팅의 경계를 넘어 <br/>
+                                국내외 브랜드 런칭, 바우처 수행, <br/>
+                                공공기관 캠페인, 플리마켓·팝업스토어 운영 등 <br/>
+                                다양한 프로젝트를 수행해왔습니다.
+                            </p>
+                            <p class="t2">
+                                우리는 앞으로도 새로운 방식의 마케팅을 <br/>
+                                더 많은 브랜드와 함께 만들어갈 준비가 되어 있습니다.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- <section class="contentListSec">
+                <div class="inner">
+                    <h1 class="main_title2">성과를 이끄는 콘텐츠</h1>
+                    <ul class="contents_list">
+                        <li>
+                            <a href="#">
+                                <div class="item">
+                                    <div class="imgBox"><div class="imgBg" style="background-image: url('./img/sub/sub02_1/ex1.jpg');"></div></div>
+                                    <div class="title">강화루지 SNS 매체 운영 및 콘텐츠 제작</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="item">
+                                    <div class="imgBox"><div class="imgBg" style="background-image: url('./img/sub/sub02_1/ex2.jpg');"></div></div>
+                                    <div class="title">CCTV 관재센터 홍보영상</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="item">
+                                    <div class="imgBox"><div class="imgBg" style="background-image: url('./img/sub/sub02_1/ex3.jpg');"></div></div>
+                                    <div class="title">버터샵 SNS 매체 운영 및 바이럴 마케팅 진행</div>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="item">
+                                    <div class="imgBox"><div class="imgBg" style="background-image: url('./img/sub/sub02_1/ex4.jpg');"></div></div>
+                                    <div class="title">코웨이 직무소개 영상 제작</div>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section> -->
+       
+                <!--개인정보처리방침-->
+                <section class="privacyPopup" id="privacyPopup">
+                    <div class="inner">
+                        <div class="contentWrap">
+                            <div class="titleBox">
+                                <span>개인정보 처리방침</span>
+                                <img src="./img/common/close-btn.png" alt="closeBtn" class="closeBtn">
+                            </div>
+                            <div class="contentBox">
+                                해당 홈페이지에 맞는 개인정보처리방침을 입력합니다.           
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- 푸터 시작 { -->
+                 <footer>
+                    <section class="contentBox">
+                        <div class="inner">
+                            <div class="halfBox">
+                                <div class="leftBox">
+                                    <img src="./img/header/black_logo.svg" alt="Red Bricks" class="logo" />
+                                    <ul class="infoList">
+                                        <li>(주)레드브릭스</li>
+                                        <li>대표자 : 김광연</li>
+                                        <li>대표번호 : 02-338-2799</li>
+                                        <li> FAX : 02-6280-2512</li>
+                                        <li>E-mail : service@redbricks.co.kr</li>
+                                        <li>주소 : 서울 금천구 벚꽃로 254 14층 1414호</li>
+                                    </ul>
+                                </div>
+                                <div class="rightBox">
+                                    <div class="title">Red Bricks SNS</div>
+                                    <ul class="snsList">
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                                <div class="snsName">instagram</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                                <div class="snsName">Youtube</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/instagram_icon.svg" alt="인스타그램" class="icon" />
+                                                <div class="snsName">Project Man</div>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#" target="_blank">
+                                                <img src="./img/footer/youtube_icon.svg" alt="유튜브" class="icon" />
+                                                <div class="snsName">MoodStudio</div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                    <section class="bottomSec">
+                        <div class="inner">
+                            <a href="#" class="privacy privacyPopupBtn">개인정보 처리방침</a>
+                            <div class="copy_right">ⓒ Red Bricks. All rights reserved</div>
+                        </div>
+                    </section>
+                </footer>
+                <!-- } 푸터 끝 -->
+
+           </article>
+       </main>
+    </body>
+</html>
